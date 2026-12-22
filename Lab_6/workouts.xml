@@ -1,0 +1,28 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<workouts>
+    <workout>
+        <workout_id>1</workout_id>
+        <user_id>1</user_id>
+        <date>2024-01-01</date>
+        <type>бег</type>
+        <duration>45</duration>
+        <distance>8.2</distance>
+        <calories>420</calories>
+        <avg_heart_rate>165</avg_heart_rate>
+        <intensity>высокая</intensity>
+    </workout>
+
+    <workout>
+        <workout_id>2</workout_id>
+        <user_id>1</user_id>
+        <date>2024-01-02</date>
+        <type>силовая тренировка</type>
+        <duration>60</duration>
+        <distance>0</distance>
+        <calories>380</calories>
+        <avg_heart_rate>135</avg_heart_rate>
+        <intensity>средняя</intensity>
+    </workout>
+</workouts>
